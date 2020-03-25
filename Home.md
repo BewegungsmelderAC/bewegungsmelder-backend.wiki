@@ -1,0 +1,1 @@
+Hier sollen sowohl Endpunkte für die Kommunikation mit den beiden Frontends als auch entwicklungstypische Dinge wie das Arbeiten mit Konfigurationsdateien und das lokale Entwickeln beschrieben werden.
